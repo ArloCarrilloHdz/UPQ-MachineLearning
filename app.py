@@ -65,7 +65,7 @@ def cargar_artefactos():
     vectorizador = joblib.load("vectorizador.pkl")
     df = pd.concat([
         pd.read_csv("dataset_upq.csv", encoding="utf-8"),
-        pd.read_csv("dataset_upq.csv", encoding="utf-8")
+        pd.read_csv("dataset2_upq.csv", encoding="utf-8")
     ], ignore_index=True)
     mapa_respuestas = (
         df.drop_duplicates("intencion")
