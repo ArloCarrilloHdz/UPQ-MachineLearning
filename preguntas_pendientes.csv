@@ -1,0 +1,16 @@
+fecha,pregunta,confianza,intenciones_probables,estado,intencion_asignada
+,careras en la universidad,0.176652,fundacion_upq: 17.67%; cafeterias_oxxo: 13.81%; oferta_educativa: 13.56%,Pendiente,cafeterias_oxxo
+2026-11-29 12:48:25,hubicacion,0.229405,direccion_ubicacion: 22.94%; materias_tiid_ciclo1: 5.03%; materias_tiid_ciclo2: 4.86%,Aprobada,
+2026-11-29 12:48:36,cual es la hubicasion de la universidad,0.242853,direccion_ubicacion: 24.29%; fundacion_upq: 16.40%; cafeterias_oxxo: 9.81%,Aprobada,
+2026-11-29 13:27:42,ubicasion ,0.184851,direccion_ubicacion: 18.49%; materias_tiid_ciclo2: 4.42%; materias_tiid_ciclo1: 4.27%,Aprobada,
+2026-11-29 13:41:50,hubicasion,0.119285,direccion_ubicacion: 11.93%; procesos_admision_ciclo: 5.04%; materias_tiid_ciclo2: 4.85%,Aprobada,
+2026-11-29 13:41:54,hubicaciom,0.189297,direccion_ubicacion: 18.93%; materias_tiid_ciclo2: 5.45%; materias_tiid_ciclo1: 4.68%,Aprobada,
+2026-11-29 14:13:20,que profesores hay',0.198313,docentes_materias_tiid: 19.83%; oferta_educativa: 7.58%; materias_tiid_ciclo2: 5.74%,Aprobada,
+2026-11-29 14:52:48,bacasiones,0.158201,materias_tiid_ciclo2: 15.82%; materias_tiid_ciclo1: 11.93%; calendario_vacaciones_dias_inhabiles: 6.33%,Pendiente,calendario_vacaciones_dias_inhabiles
+2026-11-29 14:55:15,que profesores ay,0.269018,docentes_materias_tiid: 26.90%; materias_tiid_ciclo2: 5.32%; oferta_educativa: 5.03%,Aprobada,
+2026-11-29 14:55:28,profesores  de las carreras,0.279962,oferta_educativa: 28.00%; docentes_materias_tiid: 17.93%; duracion_cuatrimestres: 4.86%,Pendiente,
+2026-11-29 14:55:35,cuales son los profesores ,0.196912,docentes_materias_tiid: 19.69%; calendario_evaluaciones_becas_pagos: 8.64%; materias_tiid_ciclo2: 5.58%,Aprobada,
+2026-11-29 14:57:00,ingenieria en redes,0.226545,oferta_educativa: 22.65%; materias_tiid_ciclo1: 11.46%; abreviaturas_carreras_upq: 7.46%,Pendiente,
+2026-11-29 14:57:37,que hago si estoy en 6to,0.156817,sii_tramites: 15.68%; horarios_transporte: 9.78%; materias_tiid_ciclo1: 6.08%,Aprobada,
+2026-11-29 15:21:40,que debo hacer si voy en 3to,0.210295,horarios_transporte: 21.03%; sii_tramites: 14.48%; materias_tiid_ciclo1: 7.77%,Pendiente,
+2026-11-29 15:21:50,que debo hacer si voy en 6to cuatrimestre,0.206319,materias_tiid_ciclo1: 20.63%; materias_tiid_ciclo2: 11.06%; materias_tiid_ciclo3: 8.78%,Rechazada,
