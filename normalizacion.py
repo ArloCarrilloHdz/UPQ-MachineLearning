@@ -17,6 +17,16 @@ ABREV = {
     "profe": "profesor"
 }
 
+STOPWORDS_ES = frozenset("""
+a al algo algunas algunos ante antes como con contra cual cuando de del desde
+donde durante e el ella ellas ellos en entre era erais eran eres es esa esas
+ese eso esos esta estaba estaban estado estamos estan estar estas este esto
+estos fue fueron ha habia han hasta hay la las le les lo los mas me mi mis
+mientras mucho muchos muy nos nosotros nuestra nuestras nuestro nuestros o os
+otra otras otro otros para pero poco por porque que quien se sea ser sobre su
+sus te tiene tienen todo todos tu tus un una unas uno unos y ya
+""".split())
+
 
 def limpiar_texto(texto: object) -> str:
     texto = str(texto).lower().strip()
@@ -32,3 +42,8 @@ def limpiar_texto(texto: object) -> str:
     texto = re.sub(r"(.)\1{2,}", reducir_repeticiones, texto)
     texto = re.sub(r"\s+", " ", texto).strip()
     return " ".join(ABREV.get(palabra, palabra) for palabra in texto.split())
+
+
+def filtrar_stopwords_es(texto: object) -> str:
+    palabras = str(texto).split()
+    return " ".join(palabra for palabra in palabras if palabra not in STOPWORDS_ES)

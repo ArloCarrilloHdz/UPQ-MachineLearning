@@ -19,3 +19,11 @@ fecha,pregunta,confianza,intenciones_probables,estado,intencion_asignada
 2026-11-29 16:56:19,"donde puedo tramitar las Becas estatales y federales externas compatibles con la matrícula activa, y cuando son las convocatorias ",0.186977,becas_upq: 18.70%; calendario_evaluaciones_becas_pagos: 7.85%; procesos_admision_ciclo: 5.67%,Aprobada,becas_upq
 2026-11-30 19:20:15,cual es mi calificacion,0.179889,calendario_evaluaciones_becas_pagos: 17.99%; sii_tramites: 16.86%; reinscripcion: 13.72%,Pendiente,
 2026-11-30 19:22:57,cuál es la carrera más corta?,0.334425,orientacion_vocacional: 33.44%; oferta_educativa: 7.19%; abreviaturas_carreras_upq: 5.75%,Pendiente,
+2026-12-01 00:10:36,cuales son los talleres,0.117784,representativos_upq: 11.78%; calendario_evaluaciones_becas_pagos: 6.53%; identidad_asistente: 5.12%,Pendiente,
+2026-12-01 00:11:08,tranporte,0.223427,ubicacion_transporte: 22.34%; horarios_transporte: 19.24%; representativos_upq: 4.20%,Pendiente,
+2026-12-01 00:11:43,que talleres hay,0.336457,representativos_upq: 33.65%; identidad_asistente: 7.76%; saludo: 6.16%,Pendiente,
+2026-12-01 00:11:48,talleres en la upq,0.182503,representativos_upq: 18.25%; identidad_asistente: 4.76%; direccion_ubicacion: 4.59%,Pendiente,
+2026-12-01 00:13:37,quiero ver mi calificaciomn,0.203212,reinscripcion: 20.32%; sii_tramites: 15.52%; calendario_evaluaciones_becas_pagos: 6.10%,Pendiente,
+2026-12-01 00:59:28,numero de vinculacion,0.089354,contacto_horarios: 8.94%; ingles_titulacion: 6.26%; titulacion: 4.45%,Pendiente,
+2026-12-01 00:59:50,telecomunicaciones,0.076506,direccion_ubicacion: 7.65%; materias_tiid_ciclo2: 5.85%; materias_tiid_ciclo1: 5.31%,Pendiente,
+2026-12-01 01:01:06,numeros,0.087329,contacto_telefono_general: 8.73%; contacto_caja: 6.79%; contacto_direccion_de_tecnologias_de_informacion_y_comunicacion: 4.94%,Pendiente,
